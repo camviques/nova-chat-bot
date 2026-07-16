@@ -13,6 +13,9 @@ const groq = new OpenAI({
     baseURL: "https://api.groq.com/openai/v1" 
 });
 
+app.get('/', (req, res) => {
+    res.send('¡Nova está online y funcionando correctamente!');
+});
 app.post('/api/chat', async (req, res) => {
     const { userMessage } = req.body;
 
