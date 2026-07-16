@@ -55,7 +55,7 @@
         chatBox.innerHTML += `<div class="message"><b>Tú:</b> ${message}</div>`;
         input.value = '';
 
-        const response = await fetch('https://nova-chat-api.onrender.com', {
+        const response = await fetch('https://nova-chat-api.onrender.com/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ userMessage: message })
